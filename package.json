@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "accept-language-parser": "^1.5.0",
-    "hono": "^4.13.17",
+    "hono": "^4.13.23",
     "just-clamp": "^4.2.0",
     "just-has": "^2.3.0",
     "just-is-empty": "^3.4.1",
@@ -41,7 +41,7 @@
     "cpx2": "^9.0.3",
     "foreach-cli": "^1.8.1",
     "npm-run-all2": "^9.0.2",
-    "wrangler": "^4.160.0"
+    "wrangler": "^4.169.1"
   },
   "overrides": {
     "cpx2": {
@@ -59,6 +59,9 @@
     },
     "typescript-eslint": {
       "minimatch": "^11.0.1"
+    },
+    "eslint": {
+      "cross-spawn": "^7.1.2"
     }
   }
 }
