@@ -19,6 +19,10 @@ routes = [
 binding = "R2"
 bucket_name = "apollogallery-bucket"
 
+[observability.logs]
+enabled = true
+invocation_logs = true
+
 [[d1_databases]]
 binding = "DB"
 database_name = "apollo-gallery"
