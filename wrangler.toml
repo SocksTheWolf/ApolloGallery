@@ -17,7 +17,7 @@ routes = [
 
 [build]
 command = "npm run build"
-watch_dir = ["public/static", "src", "build.js", ".env"]
+watch_dir = ["public", "src", "build.js", ".env"]
 
 [[r2_buckets]]
 binding = "R2"

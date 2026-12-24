@@ -15,7 +15,7 @@ async function makeSiteBuild() {
 
     // if we're a directory, create the directory
     if ((await lstat(item)).isDirectory()) {
-      console.debug(`Making directory: ${finalLocation}`);
+      //console.debug(`Making directory: ${finalLocation}`);
       await mkdir(finalLocation, {recursive: true});
       continue;
     }
@@ -50,4 +50,12 @@ async function makeSiteBuild() {
   await copyFile(path.join("public", ".assetsignore"), path.join("dist", ".assetsignore"));
 }
 
-makeSiteBuild();
+try {
+  console.log("Building Site Structure...");
+  makeSiteBuild();
+  console.log("Complete!");
+} catch(ex) {
+  console.error(`Encountered error while building site: ${ex}`);
+  // make sure to disrupt the process
+  throw ex;
+}
