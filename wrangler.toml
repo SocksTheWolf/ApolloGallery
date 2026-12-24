@@ -15,6 +15,10 @@ routes = [
   { pattern = "www.apollo.dog", custom_domain = true }
 ]
 
+[build]
+command = "npm run build"
+watch_dir = ["public/static", "src", "build.js", ".env"]
+
 [[r2_buckets]]
 binding = "R2"
 bucket_name = "apollogallery-bucket"
@@ -67,6 +71,6 @@ KOFI_USERNAME = "SocksTheWolf"
 # Valid color names can be found here: https://picocss.com/docs/colors
 COLOR_SCHEME = "orange"
 
-# Path to the gallery application 
+# Path to the gallery application
 # (should contain no slashes, unless this serves on root, which then it should be a single slash)
 GALLERY_PATH = "/"
